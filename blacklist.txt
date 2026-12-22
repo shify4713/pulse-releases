@@ -4,3 +4,4 @@
 # Пример:
 # BadPlayer123|Доступ отозван автором
 # AnotherNick
+Liw_TWIN|Тест мафака
